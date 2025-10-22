@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<AbilityDef>
+    <defName>DT_MurdereousLeap</defName>
+    <label>Murdereous Leap</label>
+    <description>Leap to a distant location using vampiric strength.</description>
+    <iconPath>UI/Icons/Abilities/abil_demondash</iconPath>
+    <cooldownTicksRange>3000</cooldownTicksRange>
+  <verb>Verb_LongJump</verb>
+  <targetingParameters>
+    <canTargetLocations>true</canTargetLocations>
+  </targetingParameters>
+  <range>19.9</range>
+  </AbilityDef>
+</Defs>

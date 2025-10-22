@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="HatMakeableBase">
+	<defName>DT_SlaughterToPrevailMask_Metalic</defName>
+		<label>Kid of Darkness Mask (Metalic)</label>
+		<description>A mask used to spread fear and terror.</description>
+		<graphicData>
+			<texPath>Textures/Things/Apparel/Mask/Metalic/Slaughter_To_Prevail_Metalic</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costList>
+			<Plasteel>50</Plasteel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<WorkToMake>3000</WorkToMake>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Mass>1</Mass>
+      <StuffEffectMultiplierArmor>0.6</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.15</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<comps>
+			  <li Class="CompProperties_AbilityUser">
+				<abilityDefs>
+					<li>DT_MurdereousLeap</li>
+					<li>DT_ViolentTaste</li>
+					<li>DT_HatedTouch</li>
+				</abilityDefs>
+			  </li>
+		</comps>
+		<apparel>
+			<developmentalStageFilter>Adult</developmentalStageFilter>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Textures/Things/Apparel/Mask/Metalic/Slaughter_To_Prevail_Metalic</wornGraphicPath>
+			<renderSkipFlags>
+				<li>None</li>
+			</renderSkipFlags>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+			</defaultOutfitTags>
+			<tags>
+				<li>DT_HellMask</li>
+			</tags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>DT_HellGear</researchPrerequisite>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<colorGenerator IsNull="True"/>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+		<thingSetMakerTags>
+			<li>RewardStandardMidFreq</li>
+		</thingSetMakerTags>
+	</ThingDef>
+</Defs>
